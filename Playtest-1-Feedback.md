@@ -11,3 +11,5 @@
 <img width="822" height="276" alt="image" src="https://github.com/user-attachments/assets/6fc62383-5493-473b-985e-32fd1cb8cd11" />
 <img width="1331" height="835" alt="image" src="https://github.com/user-attachments/assets/1deb3777-ae11-40a1-a945-77154e1b1db5" />
 # Summary
+A lot of people had an issue where they didn't even find the bouncy castle control point.
+There was a camping issue as well as there was only one way to get to the second level and people would just camp that and melee to instant kill anyone that came up.
