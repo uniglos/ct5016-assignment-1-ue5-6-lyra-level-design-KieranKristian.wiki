@@ -11,4 +11,5 @@
 
 # Summary
 * The biggest issue this time was still that the spawn points were too 'campable'.
-* No one made comments about the cover available so the improvements I made were good.
+* People had issues with the melee still being an instant kill.
+* Overall, the feedback from this playtest was much more positive, following all the changes and additions I made from the last iteration.
