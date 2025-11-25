@@ -8,4 +8,7 @@
 <img width="1330" height="382" alt="image" src="https://github.com/user-attachments/assets/eaa384dd-e20d-46fd-98ae-4f3c91070a28" />
 <img width="814" height="337" alt="image" src="https://github.com/user-attachments/assets/2790aba8-dce3-4555-a3f9-a738551b6ec2" />
 <img width="768" height="275" alt="image" src="https://github.com/user-attachments/assets/183880cb-d1aa-43d5-8885-19eb6bf47b90" />
+
 # Summary
+* The biggest issue this time was still that the spawn points were too 'campable'.
+* No one made comments about the cover available so the improvements I made were good.
