@@ -12,5 +12,7 @@
 <img width="1331" height="835" alt="image" src="https://github.com/user-attachments/assets/1deb3777-ae11-40a1-a945-77154e1b1db5" />
 
 # Summary
-A lot of people had an issue where they didn't even find the bouncy castle control point.
-There was a camping issue as well as there was only one way to get to the second level and people would just camp that and melee to instant kill anyone that came up.
+* A lot of people had an issue where they didn't even find the bouncy castle control point.
+* There was a camping issue as well as there was only one way to get to the second level and people would just camp that and melee to instant kill anyone that came up.
+* People thought a lot of the ground floor was really open, there wasn't enough cover and was too much line of sight between the spawns and the capture point.
+* People also said there weren't enough weapon and health pick-ups.
