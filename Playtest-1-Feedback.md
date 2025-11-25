@@ -16,3 +16,4 @@
 * There was a camping issue as well as there was only one way to get to the second level and people would just camp that and melee to instant kill anyone that came up.
 * People thought a lot of the ground floor was really open, there wasn't enough cover and was too much line of sight between the spawns and the capture point.
 * People also said there weren't enough weapon and health pick-ups.
+* People also noted that they kept spawning with enemies as there isn't enough spawn points.
