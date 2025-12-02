@@ -20,5 +20,16 @@ I asked people to rate the inclusion of the bounce pads for the bouncy castle ou
 <img width="822" height="276" alt="518620823-6fc62383-5493-473b-985e-32fd1cb8cd11" src="https://github.com/user-attachments/assets/0007f3f3-ea68-458d-927b-0257d2cc8bce" />
 
 # Negatives
-* Lots of people commented that they didn't even find the bouncy castle because the teleporters were too hard to find.
+* Lots of people commented that they didn't even find the bouncy castle because the teleporters were too hard to find. One person said "The points are difficult to find and the map is easy to camp."
 * There was an issue with camping as people would just stand at the top of the trampoline tower and melee people that would come up, this made the second level completely impossible to access, cutting off access to the second and third control points.
+* People thought a lot of the ground floor was really open, there wasn't enough cover and was too much line of sight between the spawns and the capture point.
+* People also said there weren't enough weapon and health pick-ups.
+* People also noted that they kept spawning with enemies as there isn't enough spawn points.
+
+<img width="1331" height="835" alt="image" src="https://github.com/user-attachments/assets/b92251af-1063-4f8d-ba53-8b9eb2b087fe" />
+
+# Changes to Consider
+* Change the layout of the upstairs to make the teleporters easier to find.
+* Add a second bounce tower closer to spawn 2 so there is multiple ways to get up.
+* Add more cover on the ground floor.
+* Add more weapon and health pick-ups.
